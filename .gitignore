@@ -1,0 +1,25 @@
+# Keil build outputs
+Objects/
+Listings/
+
+*.o
+*.obj
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.crf
+*.d
+*.dep
+
+# Keil user/local files
+*.uvgui.*
+*.uvguix.*
+*.bak
+*.tmp
+
+# Windows
+Thumbs.db
+desktop.ini
